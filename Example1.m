@@ -12,9 +12,9 @@ val2 = 200;
 val3 = 0;
 
 if val1 < val2
-    val3 = 300;
+val3 = 300;
 else
-    val3 = 150;
+val3 = 150;
 end
 
 % tempVar = 123;
@@ -30,4 +30,5 @@ disp(['Product of x and y is: ', num2str(z)]);
 
 function output = sampleFunction(input)
 output = input^2;
+
 end
